@@ -1,0 +1,20 @@
+{
+  "name": "uroman",
+  "package": "uroman",
+  "version": "1.0.0",
+  "title": "مكتبة uroman — مكتبة uroman للغة APL للغة APL",
+  "description": "مكتبة uroman للغة APL. كلمات عربية للغة APL تلف حزمة uroman.",
+  "entry": "uroman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uroman"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uroman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uroman"
+}
