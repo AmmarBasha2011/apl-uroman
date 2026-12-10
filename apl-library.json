@@ -3,7 +3,7 @@
  "package": "uroman",
  "version": "1.0.0",
  "title": "مكتبة uroman للغة APL",
- "description": "مكتبة uroman للغة APL. كلمات عربية للغة APL تلف حزمة uroman.",
+ "description": "نقل نصوص أي كتابة إلى الحرف اللاتيني بأسماء عربية: اللغات والقواعد.",
  "entry": "uroman_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
